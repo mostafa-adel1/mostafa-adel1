@@ -6,8 +6,8 @@ I build backend services, event-driven systems and third-party integrations. Bas
 
 ## What I do
 - 🔭 Software Engineer at NHC Innovation, working on backend services for government platforms
-- ⚙️ Event-driven microservices with Spring Boot and Apache Kafka
-- 💳 Payment gateway integration (Paymob)
+- ⚙️ Event-driven microservices with Spring Boot and ActiveMQ
+- 💳 Payment gateway integration
 - 🔐 Single sign-on with Keycloak
 - 🔄 Workflow automation with Camunda
 
