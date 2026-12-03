@@ -2,7 +2,7 @@
 
 **Backend Software Engineer** | Java · Spring Boot · Microservices
 
-I build backend services, event-driven systems and third-party integrations. Based in Giza, Egypt.
+I build backend services, event-driven systems and third-party integrations.
 
 ## What I do
 - 🔭 Software Engineer at NHC Innovation, working on backend services for government platforms
